@@ -2,7 +2,7 @@
 
 Changgong is a LINE assistant that reads your messages, replies to the ones that need a reply and remembers what you promised. It is installed on your own computer: apart from LINE itself, messages only reach that computer and are handled by your own AI, and nothing is collected by us. You can see what it is doing from your phone and stop it at any time. Sona Orbit offers installation as a one-time service.
 
-[Website](https://sona-orbit.github.io/changgong/) · [Pricing and installation](https://sona-orbit.github.io/changgong/pricing/) · Contact: sona.orbit.hi@gmail.com
+[Website](https://sonaorbit.app/changgong/) · [Pricing and installation](https://sonaorbit.app/changgong/pricing/) · Contact: sona.orbit.hi@gmail.com
 
 ## Features
 
@@ -17,7 +17,7 @@ Changgong is a LINE assistant that reads your messages, replies to the ones that
 
 ## About this repository
 
-- Static website for Changgong, published with GitHub Pages at https://sona-orbit.github.io/changgong/
+- Static website for Changgong, published with GitHub Pages at https://sonaorbit.app/changgong/
 - The home page introduces the assistant; the pricing page explains installation options. Pages are in Traditional Chinese.
 - Open `index.html` or serve this directory with a static file server.
 - Published by Sona Orbit. Issues and pull requests are turned off.
