@@ -90,7 +90,7 @@ function initPricing() {
     const name=os==='win'?'Windows':'Mac';
     const subject=plan?`長工安裝：${plan}（${name}）`:'想先聊聊長工';
     const body=['您好，我想了解長工的安裝。','',plan?`方案：${plan}（NT$ ${price}）`:'方案：還沒決定',`電腦：${name}，型號／年份：`,'每天大概收到多少 LINE 訊息：','最想讓長工先幫忙的事：','方便聯絡的時間與方式：','','謝謝！'].join('\n');
-    return 'mailto:sona.orbit.hi@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    return 'mailto:hello@sonaorbit.app?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   };
   function render(){
     const win=os==='win', prices=[4999,9999,59999].map(n=>(n+(win?3000:0)).toLocaleString('en-US'));
